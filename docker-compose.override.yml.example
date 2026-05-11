@@ -1,0 +1,32 @@
+# Локальный override для docker compose. Скопируй в docker-compose.override.yml
+# и поправь порты, если какие-то заняты на твоей машине.
+# docker compose автоматически подхватывает override.yml и сливает с основным файлом.
+#
+# Чтобы посмотреть, какой порт кем занят на macOS:
+#   sudo lsof -nP -iTCP -sTCP:LISTEN | grep <PORT>
+#
+# Известные конфликты на macOS:
+#   5000  — Apple AirPlay Receiver (в System Settings → General → AirDrop & Handoff)
+#   3000  — Grafana / другие dev-серверы
+#   5432  — установленный локально PostgreSQL
+#   8080  — частые dev-серверы (Tomcat, Jenkins)
+
+services:
+  postgres:
+    ports:
+      - "55432:5432"   # пример: если у тебя стоит локальный postgres
+  mlflow:
+    ports:
+      - "5500:5000"    # уже изменено в основном compose
+  airflow-webserver:
+    ports:
+      - "18080:8080"   # пример: если 8080 занят
+  api:
+    ports:
+      - "8000:8000"
+  frontend:
+    ports:
+      - "3030:3000"    # пример: если 3000 занят
+  grafana:
+    ports:
+      - "3001:3000"

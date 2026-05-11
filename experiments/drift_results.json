@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "strength": 0.0,
+      "share_drifted": 0.0,
+      "dataset_drift": false,
+      "trigger_retraining": false,
+      "n_drifted": 0,
+      "n_features": 13
+    },
+    {
+      "strength": 0.2,
+      "share_drifted": 0.07692307692307693,
+      "dataset_drift": false,
+      "trigger_retraining": false,
+      "n_drifted": 1,
+      "n_features": 13
+    },
+    {
+      "strength": 0.5,
+      "share_drifted": 0.5384615384615384,
+      "dataset_drift": true,
+      "trigger_retraining": true,
+      "n_drifted": 7,
+      "n_features": 13
+    },
+    {
+      "strength": 0.8,
+      "share_drifted": 0.7692307692307693,
+      "dataset_drift": true,
+      "trigger_retraining": true,
+      "n_drifted": 10,
+      "n_features": 13
+    }
+  ]
+}

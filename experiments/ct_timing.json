@@ -1,0 +1,16 @@
+{
+  "ct_pipeline_durations_sec": [
+    10.27,
+    9.29,
+    8.99
+  ],
+  "ct_pipeline_mean_sec": 9.52,
+  "manual_baseline_durations_sec": [
+    142.3,
+    139.68
+  ],
+  "manual_baseline_mean_sec": 140.99,
+  "manual_estimate_sec_industry": 1800,
+  "reduction_vs_baseline_pct": 93.2,
+  "reduction_vs_industry_pct": 99.5
+}

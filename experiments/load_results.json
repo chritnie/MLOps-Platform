@@ -1,0 +1,18 @@
+{
+  "request_count": 18116,
+  "failure_count": 0,
+  "rps": 155.9,
+  "avg_ms": 14.56,
+  "min_ms": 4.4,
+  "max_ms": 663.1,
+  "p50_ms": 10,
+  "p66_ms": 11,
+  "p75_ms": 13,
+  "p80_ms": 14,
+  "p90_ms": 20,
+  "p95_ms": 31,
+  "p99_ms": 140,
+  "users": 50,
+  "spawn_rate": 10,
+  "run_time_sec": 120
+}
